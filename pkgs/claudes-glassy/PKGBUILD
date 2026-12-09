@@ -1,5 +1,5 @@
 # (c) 2026 34 & Buffy
-# Maintainer: 34 <femboyss at users dot noreply dot github dot com>
+# Maintainer: 34 <34jp at users dot noreply dot github dot com>
 #
 # claudes-glassy for Vitra, split into components:
 #   glassy-shell       the Quickshell shell (illogical-impulse + Glassy), configs, `glassy`
@@ -15,10 +15,10 @@ pkgname=(glassy-shell glassy-wallpapers)
 pkgver=2.0.r0.g0000000
 pkgrel=1
 arch=('any')
-url="https://github.com/femboyss/claudes-glassy"
+url="https://github.com/34jp/claudes-glassy"
 license=('GPL-3.0-or-later')
 makedepends=('git')
-source=("$pkgbase::git+https://github.com/femboyss/claudes-glassy.git#branch=$_branch")
+source=("$pkgbase::git+https://github.com/34jp/claudes-glassy.git#branch=$_branch")
 sha256sums=('SKIP')
 
 pkgver() {

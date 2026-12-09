@@ -15,7 +15,7 @@ command -v fakeroot >/dev/null || { echo "!! fakeroot missing: sudo pacman -S --
 TMP=$(mktemp -d); trap 'rm -rf "$TMP"' EXIT
 mkdir -p "$TMP/db" "$TMP/cache"
 
-server='https://github.com/femboyss/vitra-repo/releases/download/$arch'
+server='https://github.com/34jp/vitra-repo/releases/download/$arch'
 [[ ${1:-} == --local ]] && server="file://$ROOT/out/\$arch"
 
 cat >"$TMP/pacman.conf" <<CONF

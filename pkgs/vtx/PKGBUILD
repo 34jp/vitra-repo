@@ -1,18 +1,18 @@
 # (c) 2026 34 & Buffy
-# Maintainer: 34 <femboyss at users dot noreply dot github dot com>
+# Maintainer: 34 <34jp at users dot noreply dot github dot com>
 pkgname=vtx
 pkgver=0.2.1
 pkgrel=1
 pkgdesc="The Vitra package manager: [vitra] repo, Arch repos and the AUR in one command"
 arch=('any')
-url="https://github.com/femboyss/vtx"
+url="https://github.com/34jp/vtx"
 license=('GPL-3.0-or-later')
 depends=('bash' 'pacman' 'curl' 'jq' 'git')
 optdepends=('base-devel: build AUR packages'
             'pacman-contrib: vtx clean removes old package versions'
             'less: read PKGBUILDs before building')
 makedepends=('git')
-source=("git+https://github.com/femboyss/vtx.git#tag=v$pkgver")
+source=("git+https://github.com/34jp/vtx.git#tag=v$pkgver")
 sha256sums=('SKIP')
 
 check() {

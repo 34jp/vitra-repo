@@ -11,10 +11,10 @@ ID=vitra
 ID_LIKE=arch
 BUILD_ID=rolling
 ANSI_COLOR="38;2;225;40;133"
-HOME_URL="https://femboyss.github.io/vitra-web"
-DOCUMENTATION_URL="https://github.com/femboyss/vitra-iso"
-SUPPORT_URL="https://github.com/femboyss/vitra-iso/issues"
-BUG_REPORT_URL="https://github.com/femboyss/vitra-iso/issues"
+HOME_URL="https://34jp.github.io/vitra-web"
+DOCUMENTATION_URL="https://github.com/34jp/vitra-iso"
+SUPPORT_URL="https://github.com/34jp/vitra-iso/issues"
+BUG_REPORT_URL="https://github.com/34jp/vitra-iso/issues"
 LOGO=vitra-logo
 OS
 printf '\n  \\e[38;2;225;40;133mVitra\\e[0m  \\r  (\\l)\n\n' > /etc/issue

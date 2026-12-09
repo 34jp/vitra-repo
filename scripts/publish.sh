@@ -7,7 +7,7 @@ set -euo pipefail
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 ARCH="x86_64"
 OUT="$ROOT/out/$ARCH"
-GH_REPO="${GH_REPO:-femboyss/vitra-repo}"
+GH_REPO="${GH_REPO:-34jp/vitra-repo}"
 WEB="${WEB:-$ROOT/../vitra-web}"
 
 command -v gh >/dev/null || { echo "!! gh fehlt: sudo pacman -S github-cli && gh auth login"; exit 1; }

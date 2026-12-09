@@ -1,5 +1,5 @@
 # (c) 2026 34 & Buffy
-# Maintainer: 34 <femboyss at users dot noreply dot github dot com>
+# Maintainer: 34 <34jp at users dot noreply dot github dot com>
 #
 # cmaal for the [vitra] repo: built from a fixed release tag.
 pkgname=cmaal
@@ -7,7 +7,7 @@ pkgver=2.1.1
 pkgrel=1
 pkgdesc="A multitool for Arch Linux: one command for pacman, the AUR and flatpak, plus SSH, rollbacks and system care"
 arch=('any')
-url="https://github.com/femboyss/cmaal"
+url="https://github.com/34jp/cmaal"
 license=('Apache-2.0')
 depends=('bash' 'pacman' 'curl' 'coreutils' 'findutils' 'gawk' 'grep' 'sed' 'gzip' 'procps-ng')
 makedepends=('git' 'make')
@@ -37,7 +37,7 @@ optdepends=(
     'ufw: firewall for cmaal security firewall'
     'power-profiles-daemon: power profiles in cmaal power'
 )
-source=("$pkgname::git+https://github.com/femboyss/cmaal.git#tag=v$pkgver")
+source=("$pkgname::git+https://github.com/34jp/cmaal.git#tag=v$pkgver")
 sha256sums=('SKIP')
 
 check() {

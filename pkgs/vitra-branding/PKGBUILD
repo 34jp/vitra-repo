@@ -1,11 +1,11 @@
 # (c) 2026 34 & Buffy
-# Maintainer: 34 <femboyss at users dot noreply dot github dot com>
+# Maintainer: 34 <34jp at users dot noreply dot github dot com>
 pkgname=vitra-branding
 pkgver=1.0.0
 pkgrel=1
 pkgdesc="Vitra logo, icons, fastfetch logo and os-release branding"
 arch=('any')
-url="https://github.com/femboyss/vitra-repo"
+url="https://github.com/34jp/vitra-repo"
 license=('GPL-3.0-or-later')
 depends=('bash' 'filesystem')
 optdepends=('fastfetch: shows the Vitra logo')

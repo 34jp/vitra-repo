@@ -1,15 +1,15 @@
 # (c) 2026 34 & Buffy
-# Maintainer: 34 <femboyss at users dot noreply dot github dot com>
+# Maintainer: 34 <34jp at users dot noreply dot github dot com>
 pkgname=vitrainstall
 pkgver=0.2.1
 pkgrel=1
 pkgdesc="The graphical Vitra installer (Qt/QML interface, archinstall underneath)"
 arch=('any')
-url="https://github.com/femboyss/vitrainstall"
+url="https://github.com/34jp/vitrainstall"
 license=('GPL-3.0-or-later')
 depends=('python' 'pyside6' 'archinstall' 'arch-install-scripts' 'util-linux' 'pciutils' 'polkit')
 makedepends=('git')
-source=("git+https://github.com/femboyss/vitrainstall.git#tag=v$pkgver")
+source=("git+https://github.com/34jp/vitrainstall.git#tag=v$pkgver")
 sha256sums=('SKIP')
 
 check() {

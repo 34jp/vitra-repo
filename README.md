@@ -1,7 +1,7 @@
 # vitra-repo
 
 Package repository for **Vitra**, an Arch-based Linux distribution.
-Browse the packages: **vitra-web** -> https://femboyss.github.io/vitra-web
+Browse the packages: **vitra-web** -> https://34jp.github.io/vitra-web
 
 (c) 2026 34 & Buffy. Licensed under GPL-3.0.
 
@@ -12,7 +12,7 @@ Add this to the end of `/etc/pacman.conf`:
 ```
 [vitra]
 SigLevel = Optional TrustAll
-Server = https://github.com/femboyss/vitra-repo/releases/download/$arch
+Server = https://github.com/34jp/vitra-repo/releases/download/$arch
 ```
 
 Then:
@@ -49,7 +49,7 @@ GPGKEY=<keyid> ./scripts/build.sh   # build and sign
 ## Deutsch
 
 Paket-Repository fuer **Vitra**, eine Arch-basierte Linux-Distribution.
-Pakete anschauen: **vitra-web** -> https://femboyss.github.io/vitra-web
+Pakete anschauen: **vitra-web** -> https://34jp.github.io/vitra-web
 
 Einbinden: den `[vitra]`-Block von oben ans Ende von `/etc/pacman.conf`, dann
 `sudo pacman -Sy`. Danach findet pacman (und yay, paru, cmaal, vtx) alle Vitra-Pakete.
