@@ -1,0 +1,26 @@
+# (c) 2026 34 & Buffy
+pkgname=vtrack
+pkgver=1.0.0
+pkgrel=1
+pkgdesc="Webcam face tracking for VTube Studio, based on OpenSeeFace"
+arch=('any')
+url="https://github.com/emilianavt/OpenSeeFace"
+license=('BSD-2-Clause')
+depends=('bash' 'uv')
+makedepends=('git')
+source=("osf::git+https://github.com/emilianavt/OpenSeeFace.git#commit=50c09741897010faad721a218b2bbe14ecad6251" "vtrack.sh")
+sha256sums=('SKIP' 'SKIP')
+
+prepare() {
+    cd osf
+    sed -i 's/np.transpose(face_info.translation)/np.asarray(face_info.translation).reshape(3)/
+            s/reference + face_info.translation/reference + np.asarray(face_info.translation).reshape(3)/
+            s/pt_3d - face_info.translation/pt_3d - np.asarray(face_info.translation).reshape(3)/' tracker.py
+}
+
+package() {
+    install -Dm755 vtrack.sh "$pkgdir/usr/bin/vtrack"
+    install -d "$pkgdir/usr/share/vtrack"
+    cp -r osf/*.py osf/models "$pkgdir/usr/share/vtrack/"
+    install -Dm644 osf/LICENSE "$pkgdir/usr/share/licenses/vtrack/LICENSE"
+}
