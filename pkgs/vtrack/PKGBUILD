@@ -1,12 +1,13 @@
 # (c) 2026 34 & Buffy
 pkgname=vtrack
-pkgver=1.0.0
+pkgver=1.1.0
 pkgrel=1
 pkgdesc="Webcam face tracking for VTube Studio, based on OpenSeeFace"
 arch=('any')
 url="https://github.com/emilianavt/OpenSeeFace"
 license=('BSD-2-Clause')
-depends=('bash' 'uv')
+depends=('bash' 'uv' 'ffmpeg' 'xorg-xprop')
+optdepends=('v4l2loopback-dkms: vtrack cam')
 makedepends=('git')
 source=("osf::git+https://github.com/emilianavt/OpenSeeFace.git#commit=50c09741897010faad721a218b2bbe14ecad6251" "vtrack.sh")
 sha256sums=('SKIP' 'SKIP')
