@@ -2,7 +2,7 @@
 # Maintainer: 34 <34jp at users dot noreply dot github dot com>
 pkgname=vitra-branding
 pkgver=1.0.0
-pkgrel=1
+pkgrel=2
 pkgdesc="Vitra logo, icons, fastfetch logo and os-release branding"
 arch=('any')
 url="https://github.com/34jp/vitra-repo"
@@ -27,7 +27,7 @@ sha256sums=('c131becfcc70f5b12dbea26b615f790e3c17fce71afdb5e17fb29df82add50a0'
             'e2d2f3aa3ac2277b32c7f41507b41783458a86c9821d3c4ccc5cbb07195480ad'
             'b5e612fc6631b32ebd18622ca1eb106d7b6661dea73a701e1e64e7cce48129fb'
             'de6c01c0425ef8541badad0d8165f7454c5b658400f71dab8e1fbbcde5c0a29d'
-            'd69a0d71a648cae122badbf3637e00756af4c68c067496639d25bbc0f5faaf49'
+            'eb9c7a8d20161ca5adb04011723a3de67d78f77cc7b1aa3b798502f7f569d290'
             'f3f2880b13fde922aa869946c3dd2a8dc3ff51cb622210388c600490fcc2d58c')
 
 package() {
