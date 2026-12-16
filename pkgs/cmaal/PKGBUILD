@@ -3,7 +3,7 @@
 #
 # cmaal for the [vitra] repo: built from a fixed release tag.
 pkgname=cmaal
-pkgver=2.1.1
+pkgver=2.2.1
 pkgrel=1
 pkgdesc="A multitool for Arch Linux: one command for pacman, the AUR and flatpak, plus SSH, rollbacks and system care"
 arch=('any')
@@ -37,7 +37,7 @@ optdepends=(
     'ufw: firewall for cmaal security firewall'
     'power-profiles-daemon: power profiles in cmaal power'
 )
-source=("$pkgname::git+https://github.com/34jp/cmaal.git#tag=v$pkgver")
+source=("$pkgname::git+https://github.com/34jp/cmaal.git#commit=457fbfe03b4323e5b888fb6458b22e84112fb71e")
 sha256sums=('SKIP')
 
 check() {
